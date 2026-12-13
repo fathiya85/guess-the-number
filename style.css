@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background: #1f2a44;
+  color: #1f2a44;
+}
+
+.game {
+  width: 100%;
+  max-width: 420px;
+  background: #fff8e7;
+  border-radius: 20px;
+  padding: 2rem 1.75rem;
+  box-shadow: 0 12px 0 #f2a541;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.intro {
+  margin: 0 0 1.25rem;
+  text-align: center;
+  color: #4b587a;
+}
+
+.stats {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.stat {
+  flex: 1;
+  background: #ffffff;
+  border: 2px solid #1f2a44;
+  border-radius: 12px;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #4b587a;
+}
+
+.stat-value {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.meter {
+  height: 14px;
+  background: #e6dfc9;
+  border-radius: 7px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  background: #3a86ff;
+  border-radius: 7px;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.message {
+  min-height: 1.5rem;
+  margin: 0 0 1rem;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+.message.win {
+  color: #1b8a5a;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem;
+  font-size: 1.1rem;
+  border: 2px solid #1f2a44;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+button {
+  padding: 0.7rem 1.2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: #1f2a44;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #33436b;
+}
+
+button:disabled,
+input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #f2a541;
+  outline-offset: 2px;
+}
+
+.secondary {
+  display: block;
+  width: 100%;
+  margin-top: 1.25rem;
+  color: #1f2a44;
+  background: transparent;
+  border: 2px solid #1f2a44;
+}
+
+.secondary:hover {
+  background: #f2e7c8;
+}
+
+.history h2 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.history-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.history-list li {
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-weight: bold;
+  background: #ffffff;
+  border: 2px solid #1f2a44;
+}
+
+.history-list li.high {
+  background: #ffd9c7;
+}
+
+.history-list li.low {
+  background: #cfe3ff;
+}
+
+.history-list li.correct {
+  background: #bdeccf;
+}
+
+.history-list li.empty {
+  border: none;
+  background: none;
+  font-weight: normal;
+  color: #4b587a;
+  padding-left: 0;
+}
