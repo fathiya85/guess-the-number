@@ -9,7 +9,7 @@ The computer picks a secret number between 1 and 100, and you try to guess it.
 2. The game tells you if your guess is too high or too low.
 3. Keep guessing until you find the secret number.
 4. Your attempts and past guesses are shown on the page.
-5. Press **New game** to play again.
+5. 5. Press **Restart** to play again.
 
 ## What I Used
 
@@ -27,3 +27,7 @@ The computer picks a secret number between 1 and 100, and you try to guess it.
 ## Screenshot
 
 ![Guess the Number game](PASTE-IMAGE-HERE)
+
+🎮 Play it here: https://fathiya-guess-the-number.netlify.app
+
+https://fathiya-guess-the-number.netlify.app/
