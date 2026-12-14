@@ -185,3 +185,18 @@ input:focus-visible {
   color: #4b587a;
   padding-left: 0;
 }
+
+
+[hidden] {
+  display: none !important;
+}
+
+#start-btn {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.message.lose {
+  color: #c0392b;
+}
