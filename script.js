@@ -39,7 +39,7 @@ function showStartScreen() {
   guessBtn.disabled = true;
   startBtn.hidden = false;
   newGameBtn.hidden = true;
-  updateMeter(0, "#3a86ff");
+  updateMeter(0, "#1b8a5a");
   render();
 }
 
@@ -132,7 +132,7 @@ function makeGuess() {
       message.textContent = "Too low! Try a higher number.";
     }
     message.className = "message";
-    updateMeter(closeness, difference <= 10 ? "#f26b21" : "#3a86ff");
+        updateMeter(closeness, difference <= 10 ? "#ff2bd6" : "#39ff14");
 
     // LOSE: out of attempts
     if (game.attempts >= MAX_ATTEMPTS) {
